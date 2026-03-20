@@ -1,0 +1,12 @@
+﻿--1.15--
+INSERT INTO SINHVIEN_HO_LE
+SELECT *
+FROM SINHVIEN
+WHERE HoDem LIKE N'Lê%' OR HoDem = N'Lê'
+
+--1.16--
+UPDATE SINHVIEN_HO_LE
+SET NoiSinh = N'Quảng Bình'
+
+WHERE MaSinhVien like '%03'
+
